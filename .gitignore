@@ -1,0 +1,14 @@
+.pytest_cache/
+.venv/
+__pycache__/
+*.pyc
+
+allure-report/
+allure-results/
+
+screenshots/failed/
+tmp_artifacts/
+vendor/ms-playwright/
+.env
+.env.*
+!.env.example

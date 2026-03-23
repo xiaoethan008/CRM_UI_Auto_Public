@@ -1,0 +1,2712 @@
+[
+  {
+    "name_cn": "北京",
+    "name_en": "Beijing",
+    "search_terms": [
+      "北京",
+      "Beijing"
+    ],
+    "option_fragments": [
+      "北京",
+      "Beijing"
+    ],
+    "airport_keywords": [
+      "pek",
+      "pkx"
+    ]
+  },
+  {
+    "name_cn": "上海",
+    "name_en": "Shanghai",
+    "search_terms": [
+      "上海",
+      "Shanghai"
+    ],
+    "option_fragments": [
+      "上海",
+      "Shanghai"
+    ],
+    "airport_keywords": [
+      "sha",
+      "pvg"
+    ]
+  },
+  {
+    "name_cn": "广州",
+    "name_en": "Guangzhou",
+    "search_terms": [
+      "广州",
+      "Guangzhou"
+    ],
+    "option_fragments": [
+      "广州",
+      "Guangzhou"
+    ],
+    "airport_keywords": [
+      "can"
+    ]
+  },
+  {
+    "name_cn": "深圳",
+    "name_en": "Shenzhen",
+    "search_terms": [
+      "深圳",
+      "Shenzhen"
+    ],
+    "option_fragments": [
+      "深圳",
+      "Shenzhen"
+    ],
+    "airport_keywords": [
+      "szx"
+    ]
+  },
+  {
+    "name_cn": "成都",
+    "name_en": "Chengdu",
+    "search_terms": [
+      "成都",
+      "Chengdu"
+    ],
+    "option_fragments": [
+      "成都",
+      "Chengdu"
+    ],
+    "airport_keywords": [
+      "ctu",
+      "tfu"
+    ]
+  },
+  {
+    "name_cn": "西安",
+    "name_en": "Xi'an",
+    "search_terms": [
+      "西安",
+      "xian",
+      "xi'an"
+    ],
+    "option_fragments": [
+      "西安",
+      "Xi'an"
+    ],
+    "airport_keywords": [
+      "xiy"
+    ]
+  },
+  {
+    "name_cn": "杭州",
+    "name_en": "Hangzhou",
+    "search_terms": [
+      "杭州",
+      "Hangzhou"
+    ],
+    "option_fragments": [
+      "杭州",
+      "Hangzhou"
+    ],
+    "airport_keywords": [
+      "hgh"
+    ]
+  },
+  {
+    "name_cn": "南京",
+    "name_en": "Nanjing",
+    "search_terms": [
+      "南京",
+      "Nanjing"
+    ],
+    "option_fragments": [
+      "南京",
+      "Nanjing"
+    ],
+    "airport_keywords": [
+      "nkg"
+    ]
+  },
+  {
+    "name_cn": "武汉",
+    "name_en": "Wuhan",
+    "search_terms": [
+      "武汉",
+      "Wuhan"
+    ],
+    "option_fragments": [
+      "武汉",
+      "Wuhan"
+    ],
+    "airport_keywords": [
+      "wuh"
+    ]
+  },
+  {
+    "name_cn": "重庆",
+    "name_en": "Chongqing",
+    "search_terms": [
+      "重庆",
+      "Chongqing"
+    ],
+    "option_fragments": [
+      "重庆",
+      "Chongqing"
+    ],
+    "airport_keywords": [
+      "ckg"
+    ]
+  },
+  {
+    "name_cn": "天津",
+    "name_en": "Tianjin",
+    "search_terms": [
+      "天津",
+      "Tianjin"
+    ],
+    "option_fragments": [
+      "天津",
+      "Tianjin"
+    ],
+    "airport_keywords": [
+      "tsn"
+    ]
+  },
+  {
+    "name_cn": "青岛",
+    "name_en": "Qingdao",
+    "search_terms": [
+      "青岛",
+      "Qingdao"
+    ],
+    "option_fragments": [
+      "青岛",
+      "Qingdao"
+    ],
+    "airport_keywords": [
+      "tao"
+    ]
+  },
+  {
+    "name_cn": "大连",
+    "name_en": "Dalian",
+    "search_terms": [
+      "大连",
+      "Dalian"
+    ],
+    "option_fragments": [
+      "大连",
+      "Dalian"
+    ],
+    "airport_keywords": [
+      "dlc"
+    ]
+  },
+  {
+    "name_cn": "沈阳",
+    "name_en": "Shenyang",
+    "search_terms": [
+      "沈阳",
+      "Shenyang"
+    ],
+    "option_fragments": [
+      "沈阳",
+      "Shenyang"
+    ],
+    "airport_keywords": [
+      "she"
+    ]
+  },
+  {
+    "name_cn": "哈尔滨",
+    "name_en": "Harbin",
+    "search_terms": [
+      "哈尔滨",
+      "Harbin"
+    ],
+    "option_fragments": [
+      "哈尔滨",
+      "Harbin"
+    ],
+    "airport_keywords": [
+      "hrb"
+    ]
+  },
+  {
+    "name_cn": "长春",
+    "name_en": "Changchun",
+    "search_terms": [
+      "长春",
+      "Changchun"
+    ],
+    "option_fragments": [
+      "长春",
+      "Changchun"
+    ],
+    "airport_keywords": [
+      "cgq"
+    ]
+  },
+  {
+    "name_cn": "济南",
+    "name_en": "Jinan",
+    "search_terms": [
+      "济南",
+      "Jinan"
+    ],
+    "option_fragments": [
+      "济南",
+      "Jinan"
+    ],
+    "airport_keywords": [
+      "tna"
+    ]
+  },
+  {
+    "name_cn": "郑州",
+    "name_en": "Zhengzhou",
+    "search_terms": [
+      "郑州",
+      "Zhengzhou"
+    ],
+    "option_fragments": [
+      "郑州",
+      "Zhengzhou"
+    ],
+    "airport_keywords": [
+      "cgo"
+    ]
+  },
+  {
+    "name_cn": "长沙",
+    "name_en": "Changsha",
+    "search_terms": [
+      "长沙",
+      "Changsha"
+    ],
+    "option_fragments": [
+      "长沙",
+      "Changsha"
+    ],
+    "airport_keywords": [
+      "csx"
+    ]
+  },
+  {
+    "name_cn": "昆明",
+    "name_en": "Kunming",
+    "search_terms": [
+      "昆明",
+      "Kunming"
+    ],
+    "option_fragments": [
+      "昆明",
+      "Kunming"
+    ],
+    "airport_keywords": [
+      "kmg"
+    ]
+  },
+  {
+    "name_cn": "厦门",
+    "name_en": "Xiamen",
+    "search_terms": [
+      "厦门",
+      "Xiamen"
+    ],
+    "option_fragments": [
+      "厦门",
+      "Xiamen"
+    ],
+    "airport_keywords": [
+      "xmn"
+    ]
+  },
+  {
+    "name_cn": "福州",
+    "name_en": "Fuzhou",
+    "search_terms": [
+      "福州",
+      "Fuzhou"
+    ],
+    "option_fragments": [
+      "福州",
+      "Fuzhou"
+    ],
+    "airport_keywords": [
+      "foc"
+    ]
+  },
+  {
+    "name_cn": "南昌",
+    "name_en": "Nanchang",
+    "search_terms": [
+      "南昌",
+      "Nanchang"
+    ],
+    "option_fragments": [
+      "南昌",
+      "Nanchang"
+    ],
+    "airport_keywords": [
+      "khn"
+    ]
+  },
+  {
+    "name_cn": "合肥",
+    "name_en": "Hefei",
+    "search_terms": [
+      "合肥",
+      "Hefei"
+    ],
+    "option_fragments": [
+      "合肥",
+      "Hefei"
+    ],
+    "airport_keywords": [
+      "hfe"
+    ]
+  },
+  {
+    "name_cn": "南宁",
+    "name_en": "Nanning",
+    "search_terms": [
+      "南宁",
+      "Nanning"
+    ],
+    "option_fragments": [
+      "南宁",
+      "Nanning"
+    ],
+    "airport_keywords": [
+      "nng"
+    ]
+  },
+  {
+    "name_cn": "桂林",
+    "name_en": "Guilin",
+    "search_terms": [
+      "桂林",
+      "Guilin"
+    ],
+    "option_fragments": [
+      "桂林",
+      "Guilin"
+    ],
+    "airport_keywords": [
+      "kwl"
+    ]
+  },
+  {
+    "name_cn": "海口",
+    "name_en": "Haikou",
+    "search_terms": [
+      "海口",
+      "Haikou"
+    ],
+    "option_fragments": [
+      "海口",
+      "Haikou"
+    ],
+    "airport_keywords": [
+      "hak"
+    ]
+  },
+  {
+    "name_cn": "三亚",
+    "name_en": "Sanya",
+    "search_terms": [
+      "三亚",
+      "Sanya"
+    ],
+    "option_fragments": [
+      "三亚",
+      "Sanya"
+    ],
+    "airport_keywords": [
+      "syx"
+    ]
+  },
+  {
+    "name_cn": "贵阳",
+    "name_en": "Guiyang",
+    "search_terms": [
+      "贵阳",
+      "Guiyang"
+    ],
+    "option_fragments": [
+      "贵阳",
+      "Guiyang"
+    ],
+    "airport_keywords": [
+      "kwe"
+    ]
+  },
+  {
+    "name_cn": "兰州",
+    "name_en": "Lanzhou",
+    "search_terms": [
+      "兰州",
+      "Lanzhou"
+    ],
+    "option_fragments": [
+      "兰州",
+      "Lanzhou"
+    ],
+    "airport_keywords": [
+      "lhw"
+    ]
+  },
+  {
+    "name_cn": "银川",
+    "name_en": "Yinchuan",
+    "search_terms": [
+      "银川",
+      "Yinchuan"
+    ],
+    "option_fragments": [
+      "银川",
+      "Yinchuan"
+    ],
+    "airport_keywords": [
+      "inc"
+    ]
+  },
+  {
+    "name_cn": "西宁",
+    "name_en": "Xining",
+    "search_terms": [
+      "西宁",
+      "Xining"
+    ],
+    "option_fragments": [
+      "西宁",
+      "Xining"
+    ],
+    "airport_keywords": [
+      "xnn"
+    ]
+  },
+  {
+    "name_cn": "乌鲁木齐",
+    "name_en": "Urumqi",
+    "search_terms": [
+      "乌鲁木齐",
+      "Urumqi"
+    ],
+    "option_fragments": [
+      "乌鲁木齐",
+      "Urumqi"
+    ],
+    "airport_keywords": [
+      "urc"
+    ]
+  },
+  {
+    "name_cn": "呼和浩特",
+    "name_en": "Hohhot",
+    "search_terms": [
+      "呼和浩特",
+      "Hohhot"
+    ],
+    "option_fragments": [
+      "呼和浩特",
+      "Hohhot"
+    ],
+    "airport_keywords": [
+      "het"
+    ]
+  },
+  {
+    "name_cn": "石家庄",
+    "name_en": "Shijiazhuang",
+    "search_terms": [
+      "石家庄",
+      "Shijiazhuang"
+    ],
+    "option_fragments": [
+      "石家庄",
+      "Shijiazhuang"
+    ],
+    "airport_keywords": [
+      "sjw"
+    ]
+  },
+  {
+    "name_cn": "太原",
+    "name_en": "Taiyuan",
+    "search_terms": [
+      "太原",
+      "Taiyuan"
+    ],
+    "option_fragments": [
+      "太原",
+      "Taiyuan"
+    ],
+    "airport_keywords": [
+      "tyn"
+    ]
+  },
+  {
+    "name_cn": "宁波",
+    "name_en": "Ningbo",
+    "search_terms": [
+      "宁波",
+      "Ningbo"
+    ],
+    "option_fragments": [
+      "宁波",
+      "Ningbo"
+    ],
+    "airport_keywords": [
+      "ngb"
+    ]
+  },
+  {
+    "name_cn": "温州",
+    "name_en": "Wenzhou",
+    "search_terms": [
+      "温州",
+      "Wenzhou"
+    ],
+    "option_fragments": [
+      "温州",
+      "Wenzhou"
+    ],
+    "airport_keywords": [
+      "wnz"
+    ]
+  },
+  {
+    "name_cn": "珠海",
+    "name_en": "Zhuhai",
+    "search_terms": [
+      "珠海",
+      "Zhuhai"
+    ],
+    "option_fragments": [
+      "珠海",
+      "Zhuhai"
+    ],
+    "airport_keywords": [
+      "zuh"
+    ]
+  },
+  {
+    "name_cn": "烟台",
+    "name_en": "Yantai",
+    "search_terms": [
+      "烟台",
+      "Yantai"
+    ],
+    "option_fragments": [
+      "烟台",
+      "Yantai"
+    ],
+    "airport_keywords": [
+      "ynt"
+    ]
+  },
+  {
+    "name_cn": "威海",
+    "name_en": "Weihai",
+    "search_terms": [
+      "威海",
+      "Weihai"
+    ],
+    "option_fragments": [
+      "威海",
+      "Weihai"
+    ],
+    "airport_keywords": [
+      "weh"
+    ]
+  },
+  {
+    "name_cn": "丽江",
+    "name_en": "Lijiang",
+    "search_terms": [
+      "丽江",
+      "Lijiang"
+    ],
+    "option_fragments": [
+      "丽江",
+      "Lijiang"
+    ],
+    "airport_keywords": [
+      "ljg"
+    ]
+  },
+  {
+    "name_cn": "大理",
+    "name_en": "Dali",
+    "search_terms": [
+      "大理",
+      "Dali"
+    ],
+    "option_fragments": [
+      "大理",
+      "Dali"
+    ],
+    "airport_keywords": [
+      "dlu"
+    ]
+  },
+  {
+    "name_cn": "泉州",
+    "name_en": "Quanzhou",
+    "search_terms": [
+      "泉州",
+      "Quanzhou"
+    ],
+    "option_fragments": [
+      "泉州",
+      "Quanzhou"
+    ],
+    "airport_keywords": [
+      "jjn"
+    ]
+  },
+  {
+    "name_cn": "无锡",
+    "name_en": "Wuxi",
+    "search_terms": [
+      "无锡",
+      "Wuxi"
+    ],
+    "option_fragments": [
+      "无锡",
+      "Wuxi"
+    ],
+    "airport_keywords": [
+      "wux"
+    ]
+  },
+  {
+    "name_cn": "南通",
+    "name_en": "Nantong",
+    "search_terms": [
+      "南通",
+      "Nantong"
+    ],
+    "option_fragments": [
+      "南通",
+      "Nantong"
+    ],
+    "airport_keywords": [
+      "ntg"
+    ]
+  },
+  {
+    "name_cn": "扬州",
+    "name_en": "Yangzhou",
+    "search_terms": [
+      "扬州",
+      "Yangzhou"
+    ],
+    "option_fragments": [
+      "扬州",
+      "Yangzhou"
+    ],
+    "airport_keywords": [
+      "yty"
+    ]
+  },
+  {
+    "name_cn": "义乌",
+    "name_en": "Yiwu",
+    "search_terms": [
+      "义乌",
+      "Yiwu"
+    ],
+    "option_fragments": [
+      "义乌",
+      "Yiwu"
+    ],
+    "airport_keywords": [
+      "yiw"
+    ]
+  },
+  {
+    "name_cn": "台州",
+    "name_en": "Taizhou",
+    "search_terms": [
+      "台州",
+      "Taizhou"
+    ],
+    "option_fragments": [
+      "台州",
+      "Taizhou"
+    ],
+    "airport_keywords": [
+      "hyn"
+    ]
+  },
+  {
+    "name_cn": "揭阳",
+    "name_en": "Jieyang",
+    "search_terms": [
+      "揭阳",
+      "Jieyang"
+    ],
+    "option_fragments": [
+      "揭阳",
+      "Jieyang"
+    ],
+    "airport_keywords": [
+      "swa"
+    ]
+  },
+  {
+    "name_cn": "绵阳",
+    "name_en": "Mianyang",
+    "search_terms": [
+      "绵阳",
+      "Mianyang"
+    ],
+    "option_fragments": [
+      "绵阳",
+      "Mianyang"
+    ],
+    "airport_keywords": [
+      "mig"
+    ]
+  },
+  {
+    "name_cn": "南充",
+    "name_en": "Nanchong",
+    "search_terms": [
+      "南充",
+      "Nanchong"
+    ],
+    "option_fragments": [
+      "南充",
+      "Nanchong"
+    ],
+    "airport_keywords": [
+      "nao"
+    ]
+  },
+  {
+    "name_cn": "宜宾",
+    "name_en": "Yibin",
+    "search_terms": [
+      "宜宾",
+      "Yibin"
+    ],
+    "option_fragments": [
+      "宜宾",
+      "Yibin"
+    ],
+    "airport_keywords": [
+      "ybp"
+    ]
+  },
+  {
+    "name_cn": "西昌",
+    "name_en": "Xichang",
+    "search_terms": [
+      "西昌",
+      "Xichang"
+    ],
+    "option_fragments": [
+      "西昌",
+      "Xichang"
+    ],
+    "airport_keywords": [
+      "xic"
+    ]
+  },
+  {
+    "name_cn": "泸州",
+    "name_en": "Luzhou",
+    "search_terms": [
+      "泸州",
+      "Luzhou"
+    ],
+    "option_fragments": [
+      "泸州",
+      "Luzhou"
+    ],
+    "airport_keywords": [
+      "lzo"
+    ]
+  },
+  {
+    "name_cn": "九寨沟",
+    "name_en": "Jiuzhaigou",
+    "search_terms": [
+      "九寨沟",
+      "Jiuzhaigou"
+    ],
+    "option_fragments": [
+      "九寨沟",
+      "Jiuzhaigou"
+    ],
+    "airport_keywords": [
+      "jzh"
+    ]
+  },
+  {
+    "name_cn": "牡丹江",
+    "name_en": "Mudanjiang",
+    "search_terms": [
+      "牡丹江",
+      "Mudanjiang"
+    ],
+    "option_fragments": [
+      "牡丹江",
+      "Mudanjiang"
+    ],
+    "airport_keywords": [
+      "mdg"
+    ]
+  },
+  {
+    "name_cn": "佳木斯",
+    "name_en": "Jiamusi",
+    "search_terms": [
+      "佳木斯",
+      "Jiamusi"
+    ],
+    "option_fragments": [
+      "佳木斯",
+      "Jiamusi"
+    ],
+    "airport_keywords": [
+      "jmu"
+    ]
+  },
+  {
+    "name_cn": "齐齐哈尔",
+    "name_en": "Qiqihar",
+    "search_terms": [
+      "齐齐哈尔",
+      "Qiqihar"
+    ],
+    "option_fragments": [
+      "齐齐哈尔",
+      "Qiqihar"
+    ],
+    "airport_keywords": [
+      "ndg"
+    ]
+  },
+  {
+    "name_cn": "延吉",
+    "name_en": "Yanji",
+    "search_terms": [
+      "延吉",
+      "Yanji"
+    ],
+    "option_fragments": [
+      "延吉",
+      "Yanji"
+    ],
+    "airport_keywords": [
+      "ynj"
+    ]
+  },
+  {
+    "name_cn": "大庆",
+    "name_en": "Daqing",
+    "search_terms": [
+      "大庆",
+      "Daqing"
+    ],
+    "option_fragments": [
+      "大庆",
+      "Daqing"
+    ],
+    "airport_keywords": [
+      "dqx"
+    ]
+  },
+  {
+    "name_cn": "通辽",
+    "name_en": "Tongliao",
+    "search_terms": [
+      "通辽",
+      "Tongliao"
+    ],
+    "option_fragments": [
+      "通辽",
+      "Tongliao"
+    ],
+    "airport_keywords": [
+      "tgo"
+    ]
+  },
+  {
+    "name_cn": "呼伦贝尔",
+    "name_en": "Hulunbuir",
+    "search_terms": [
+      "呼伦贝尔",
+      "Hulunbuir"
+    ],
+    "option_fragments": [
+      "呼伦贝尔",
+      "Hulunbuir"
+    ],
+    "airport_keywords": [
+      "hld"
+    ]
+  },
+  {
+    "name_cn": "鄂尔多斯",
+    "name_en": "Ordos",
+    "search_terms": [
+      "鄂尔多斯",
+      "Ordos"
+    ],
+    "option_fragments": [
+      "鄂尔多斯",
+      "Ordos"
+    ],
+    "airport_keywords": [
+      "dsn"
+    ]
+  },
+  {
+    "name_cn": "包头",
+    "name_en": "Baotou",
+    "search_terms": [
+      "包头",
+      "Baotou"
+    ],
+    "option_fragments": [
+      "包头",
+      "Baotou"
+    ],
+    "airport_keywords": [
+      "bav"
+    ]
+  },
+  {
+    "name_cn": "乌海",
+    "name_en": "Wuhai",
+    "search_terms": [
+      "乌海",
+      "Wuhai"
+    ],
+    "option_fragments": [
+      "乌海",
+      "Wuhai"
+    ],
+    "airport_keywords": [
+      "wua"
+    ]
+  },
+  {
+    "name_cn": "满洲里",
+    "name_en": "Manzhouli",
+    "search_terms": [
+      "满洲里",
+      "Manzhouli"
+    ],
+    "option_fragments": [
+      "满洲里",
+      "Manzhouli"
+    ],
+    "airport_keywords": [
+      "nzh"
+    ]
+  },
+  {
+    "name_cn": "二连浩特",
+    "name_en": "Erenhot",
+    "search_terms": [
+      "二连浩特",
+      "Erenhot"
+    ],
+    "option_fragments": [
+      "二连浩特",
+      "Erenhot"
+    ],
+    "airport_keywords": [
+      "erl"
+    ]
+  },
+  {
+    "name_cn": "阿克苏",
+    "name_en": "Aksu",
+    "search_terms": [
+      "阿克苏",
+      "Aksu"
+    ],
+    "option_fragments": [
+      "阿克苏",
+      "Aksu"
+    ],
+    "airport_keywords": [
+      "aku"
+    ]
+  },
+  {
+    "name_cn": "喀什",
+    "name_en": "Kashgar",
+    "search_terms": [
+      "喀什",
+      "Kashgar"
+    ],
+    "option_fragments": [
+      "喀什",
+      "Kashgar"
+    ],
+    "airport_keywords": [
+      "khg"
+    ]
+  },
+  {
+    "name_cn": "库尔勒",
+    "name_en": "Korla",
+    "search_terms": [
+      "库尔勒",
+      "Korla"
+    ],
+    "option_fragments": [
+      "库尔勒",
+      "Korla"
+    ],
+    "airport_keywords": [
+      "krl"
+    ]
+  },
+  {
+    "name_cn": "伊宁",
+    "name_en": "Yining",
+    "search_terms": [
+      "伊宁",
+      "Yining"
+    ],
+    "option_fragments": [
+      "伊宁",
+      "Yining"
+    ],
+    "airport_keywords": [
+      "yin"
+    ]
+  },
+  {
+    "name_cn": "阿勒泰",
+    "name_en": "Altay",
+    "search_terms": [
+      "阿勒泰",
+      "Altay"
+    ],
+    "option_fragments": [
+      "阿勒泰",
+      "Altay"
+    ],
+    "airport_keywords": [
+      "aat"
+    ]
+  },
+  {
+    "name_cn": "克拉玛依",
+    "name_en": "Karamay",
+    "search_terms": [
+      "克拉玛依",
+      "Karamay"
+    ],
+    "option_fragments": [
+      "克拉玛依",
+      "Karamay"
+    ],
+    "airport_keywords": [
+      "kry"
+    ]
+  },
+  {
+    "name_cn": "和田",
+    "name_en": "Hotan",
+    "search_terms": [
+      "和田",
+      "Hotan"
+    ],
+    "option_fragments": [
+      "和田",
+      "Hotan"
+    ],
+    "airport_keywords": [
+      "htn"
+    ]
+  },
+  {
+    "name_cn": "吐鲁番",
+    "name_en": "Turpan",
+    "search_terms": [
+      "吐鲁番",
+      "Turpan"
+    ],
+    "option_fragments": [
+      "吐鲁番",
+      "Turpan"
+    ],
+    "airport_keywords": [
+      "tlq"
+    ]
+  },
+  {
+    "name_cn": "拉萨",
+    "name_en": "Lhasa",
+    "search_terms": [
+      "拉萨",
+      "Lhasa"
+    ],
+    "option_fragments": [
+      "拉萨",
+      "Lhasa"
+    ],
+    "airport_keywords": [
+      "lxa"
+    ]
+  },
+  {
+    "name_cn": "林芝",
+    "name_en": "Nyingchi",
+    "search_terms": [
+      "林芝",
+      "nyingchi",
+      "linzhi"
+    ],
+    "option_fragments": [
+      "林芝",
+      "Nyingchi"
+    ],
+    "airport_keywords": [
+      "lzy"
+    ]
+  },
+  {
+    "name_cn": "昌都",
+    "name_en": "Qamdo",
+    "search_terms": [
+      "昌都",
+      "qamdo",
+      "changdu"
+    ],
+    "option_fragments": [
+      "昌都",
+      "Qamdo"
+    ],
+    "airport_keywords": [
+      "bpx"
+    ]
+  },
+  {
+    "name_cn": "日喀则",
+    "name_en": "Shigatse",
+    "search_terms": [
+      "日喀则",
+      "shigatse"
+    ],
+    "option_fragments": [
+      "日喀则",
+      "Shigatse"
+    ],
+    "airport_keywords": [
+      "rkz"
+    ]
+  },
+  {
+    "name_cn": "格尔木",
+    "name_en": "Golmud",
+    "search_terms": [
+      "格尔木",
+      "Golmud"
+    ],
+    "option_fragments": [
+      "格尔木",
+      "Golmud"
+    ],
+    "airport_keywords": [
+      "goq"
+    ]
+  },
+  {
+    "name_cn": "德令哈",
+    "name_en": "Delingha",
+    "search_terms": [
+      "德令哈",
+      "Delingha"
+    ],
+    "option_fragments": [
+      "德令哈",
+      "Delingha"
+    ],
+    "airport_keywords": [
+      "hxd"
+    ]
+  },
+  {
+    "name_cn": "玉树",
+    "name_en": "Yushu",
+    "search_terms": [
+      "玉树",
+      "Yushu"
+    ],
+    "option_fragments": [
+      "玉树",
+      "Yushu"
+    ],
+    "airport_keywords": [
+      "yus"
+    ]
+  },
+  {
+    "name_cn": "敦煌",
+    "name_en": "Dunhuang",
+    "search_terms": [
+      "敦煌",
+      "Dunhuang"
+    ],
+    "option_fragments": [
+      "敦煌",
+      "Dunhuang"
+    ],
+    "airport_keywords": [
+      "dnh"
+    ]
+  },
+  {
+    "name_cn": "嘉峪关",
+    "name_en": "Jiayuguan",
+    "search_terms": [
+      "嘉峪关",
+      "Jiayuguan"
+    ],
+    "option_fragments": [
+      "嘉峪关",
+      "Jiayuguan"
+    ],
+    "airport_keywords": [
+      "jgn"
+    ]
+  },
+  {
+    "name_cn": "张掖",
+    "name_en": "Zhangye",
+    "search_terms": [
+      "张掖",
+      "Zhangye"
+    ],
+    "option_fragments": [
+      "张掖",
+      "Zhangye"
+    ],
+    "airport_keywords": [
+      "yzy"
+    ]
+  },
+  {
+    "name_cn": "天水",
+    "name_en": "Tianshui",
+    "search_terms": [
+      "天水",
+      "Tianshui"
+    ],
+    "option_fragments": [
+      "天水",
+      "Tianshui"
+    ],
+    "airport_keywords": [
+      "thq"
+    ]
+  },
+  {
+    "name_cn": "秦皇岛",
+    "name_en": "Qinhuangdao",
+    "search_terms": [
+      "秦皇岛",
+      "Qinhuangdao"
+    ],
+    "option_fragments": [
+      "秦皇岛",
+      "Qinhuangdao"
+    ],
+    "airport_keywords": [
+      "bpe"
+    ]
+  },
+  {
+    "name_cn": "唐山",
+    "name_en": "Tangshan",
+    "search_terms": [
+      "唐山",
+      "Tangshan"
+    ],
+    "option_fragments": [
+      "唐山",
+      "Tangshan"
+    ],
+    "airport_keywords": [
+      "tvs"
+    ]
+  },
+  {
+    "name_cn": "普洱",
+    "name_en": "Pu'er",
+    "search_terms": [
+      "普洱",
+      "puer",
+      "pu'er"
+    ],
+    "option_fragments": [
+      "普洱",
+      "Pu'er"
+    ],
+    "airport_keywords": [
+      "sym"
+    ]
+  },
+  {
+    "name_cn": "西双版纳",
+    "name_en": "Xishuangbanna",
+    "search_terms": [
+      "西双版纳",
+      "Xishuangbanna"
+    ],
+    "option_fragments": [
+      "西双版纳",
+      "Xishuangbanna"
+    ],
+    "airport_keywords": [
+      "jhg"
+    ]
+  },
+  {
+    "name_cn": "保山",
+    "name_en": "Baoshan",
+    "search_terms": [
+      "保山",
+      "Baoshan"
+    ],
+    "option_fragments": [
+      "保山",
+      "Baoshan"
+    ],
+    "airport_keywords": [
+      "bsd"
+    ]
+  },
+  {
+    "name_cn": "芒市",
+    "name_en": "Mangshi",
+    "search_terms": [
+      "芒市",
+      "Mangshi"
+    ],
+    "option_fragments": [
+      "芒市",
+      "Mangshi"
+    ],
+    "airport_keywords": [
+      "lum"
+    ]
+  },
+  {
+    "name_cn": "昭通",
+    "name_en": "Zhaotong",
+    "search_terms": [
+      "昭通",
+      "Zhaotong"
+    ],
+    "option_fragments": [
+      "昭通",
+      "Zhaotong"
+    ],
+    "airport_keywords": [
+      "zat"
+    ]
+  },
+  {
+    "name_cn": "腾冲",
+    "name_en": "Tengchong",
+    "search_terms": [
+      "腾冲",
+      "Tengchong"
+    ],
+    "option_fragments": [
+      "腾冲",
+      "Tengchong"
+    ],
+    "airport_keywords": [
+      "tcz"
+    ]
+  },
+  {
+    "name_cn": "文山",
+    "name_en": "Wenshan",
+    "search_terms": [
+      "文山",
+      "Wenshan"
+    ],
+    "option_fragments": [
+      "文山",
+      "Wenshan"
+    ],
+    "airport_keywords": [
+      "wnh"
+    ]
+  },
+  {
+    "name_cn": "安庆",
+    "name_en": "Anqing",
+    "search_terms": [
+      "安庆",
+      "Anqing"
+    ],
+    "option_fragments": [
+      "安庆",
+      "Anqing"
+    ],
+    "airport_keywords": [
+      "aqg"
+    ]
+  },
+  {
+    "name_cn": "黄山",
+    "name_en": "Huangshan",
+    "search_terms": [
+      "黄山",
+      "Huangshan"
+    ],
+    "option_fragments": [
+      "黄山",
+      "Huangshan"
+    ],
+    "airport_keywords": [
+      "txn"
+    ]
+  },
+  {
+    "name_cn": "阜阳",
+    "name_en": "Fuyang",
+    "search_terms": [
+      "阜阳",
+      "Fuyang"
+    ],
+    "option_fragments": [
+      "阜阳",
+      "Fuyang"
+    ],
+    "airport_keywords": [
+      "fug"
+    ]
+  },
+  {
+    "name_cn": "池州",
+    "name_en": "Chizhou",
+    "search_terms": [
+      "池州",
+      "Chizhou"
+    ],
+    "option_fragments": [
+      "池州",
+      "Chizhou"
+    ],
+    "airport_keywords": [
+      "juh"
+    ]
+  },
+  {
+    "name_cn": "北海",
+    "name_en": "Beihai",
+    "search_terms": [
+      "北海",
+      "Beihai"
+    ],
+    "option_fragments": [
+      "北海",
+      "Beihai"
+    ],
+    "airport_keywords": [
+      "bhy"
+    ]
+  },
+  {
+    "name_cn": "柳州",
+    "name_en": "Liuzhou",
+    "search_terms": [
+      "柳州",
+      "Liuzhou"
+    ],
+    "option_fragments": [
+      "柳州",
+      "Liuzhou"
+    ],
+    "airport_keywords": [
+      "lzh"
+    ]
+  },
+  {
+    "name_cn": "榆林",
+    "name_en": "Yulin",
+    "search_terms": [
+      "榆林",
+      "Yulin"
+    ],
+    "option_fragments": [
+      "榆林",
+      "Yulin"
+    ],
+    "airport_keywords": [
+      "uyn"
+    ]
+  },
+  {
+    "name_cn": "洛阳",
+    "name_en": "Luoyang",
+    "search_terms": [
+      "洛阳",
+      "Luoyang"
+    ],
+    "option_fragments": [
+      "洛阳",
+      "Luoyang"
+    ],
+    "airport_keywords": [
+      "lya"
+    ]
+  },
+  {
+    "name_cn": "南阳",
+    "name_en": "Nanyang",
+    "search_terms": [
+      "南阳",
+      "Nanyang"
+    ],
+    "option_fragments": [
+      "南阳",
+      "Nanyang"
+    ],
+    "airport_keywords": [
+      "nny"
+    ]
+  },
+  {
+    "name_cn": "宜昌",
+    "name_en": "Yichang",
+    "search_terms": [
+      "宜昌",
+      "Yichang"
+    ],
+    "option_fragments": [
+      "宜昌",
+      "Yichang"
+    ],
+    "airport_keywords": [
+      "yih"
+    ]
+  },
+  {
+    "name_cn": "襄阳",
+    "name_en": "Xiangyang",
+    "search_terms": [
+      "襄阳",
+      "Xiangyang"
+    ],
+    "option_fragments": [
+      "襄阳",
+      "Xiangyang"
+    ],
+    "airport_keywords": [
+      "xfn"
+    ]
+  },
+  {
+    "name_cn": "神农架",
+    "name_en": "Shennongjia",
+    "search_terms": [
+      "神农架",
+      "Shennongjia"
+    ],
+    "option_fragments": [
+      "神农架",
+      "Shennongjia"
+    ],
+    "airport_keywords": [
+      "hpg"
+    ]
+  },
+  {
+    "name_cn": "恩施",
+    "name_en": "Enshi",
+    "search_terms": [
+      "恩施",
+      "Enshi"
+    ],
+    "option_fragments": [
+      "恩施",
+      "Enshi"
+    ],
+    "airport_keywords": [
+      "enh"
+    ]
+  },
+  {
+    "name_cn": "荆州",
+    "name_en": "Jingzhou",
+    "search_terms": [
+      "荆州",
+      "Jingzhou"
+    ],
+    "option_fragments": [
+      "荆州",
+      "Jingzhou"
+    ],
+    "airport_keywords": [
+      "shs"
+    ]
+  },
+  {
+    "name_cn": "锦州",
+    "name_en": "Jinzhou",
+    "search_terms": [
+      "锦州",
+      "Jinzhou"
+    ],
+    "option_fragments": [
+      "锦州",
+      "Jinzhou"
+    ],
+    "airport_keywords": [
+      "jnz"
+    ]
+  },
+  {
+    "name_cn": "鞍山",
+    "name_en": "Anshan",
+    "search_terms": [
+      "鞍山",
+      "Anshan"
+    ],
+    "option_fragments": [
+      "鞍山",
+      "Anshan"
+    ],
+    "airport_keywords": [
+      "aog"
+    ]
+  },
+  {
+    "name_cn": "丹东",
+    "name_en": "Dandong",
+    "search_terms": [
+      "丹东",
+      "Dandong"
+    ],
+    "option_fragments": [
+      "丹东",
+      "Dandong"
+    ],
+    "airport_keywords": [
+      "ddg"
+    ]
+  },
+  {
+    "name_cn": "惠州",
+    "name_en": "Huizhou",
+    "search_terms": [
+      "惠州",
+      "Huizhou"
+    ],
+    "option_fragments": [
+      "惠州",
+      "Huizhou"
+    ],
+    "airport_keywords": [
+      "huz"
+    ]
+  },
+  {
+    "name_cn": "梅州",
+    "name_en": "Meizhou",
+    "search_terms": [
+      "梅州",
+      "Meizhou"
+    ],
+    "option_fragments": [
+      "梅州",
+      "Meizhou"
+    ],
+    "airport_keywords": [
+      "mxz"
+    ]
+  },
+  {
+    "name_cn": "湛江",
+    "name_en": "Zhanjiang",
+    "search_terms": [
+      "湛江",
+      "Zhanjiang"
+    ],
+    "option_fragments": [
+      "湛江",
+      "Zhanjiang"
+    ],
+    "airport_keywords": [
+      "zha"
+    ]
+  },
+  {
+    "name_cn": "常德",
+    "name_en": "Changde",
+    "search_terms": [
+      "常德",
+      "Changde"
+    ],
+    "option_fragments": [
+      "常德",
+      "Changde"
+    ],
+    "airport_keywords": [
+      "cgd"
+    ]
+  },
+  {
+    "name_cn": "张家界",
+    "name_en": "Zhangjiajie",
+    "search_terms": [
+      "张家界",
+      "Zhangjiajie"
+    ],
+    "option_fragments": [
+      "张家界",
+      "Zhangjiajie"
+    ],
+    "airport_keywords": [
+      "dyg"
+    ]
+  },
+  {
+    "name_cn": "永州",
+    "name_en": "Yongzhou",
+    "search_terms": [
+      "永州",
+      "Yongzhou"
+    ],
+    "option_fragments": [
+      "永州",
+      "Yongzhou"
+    ],
+    "airport_keywords": [
+      "llf"
+    ]
+  },
+  {
+    "name_cn": "邵阳",
+    "name_en": "Shaoyang",
+    "search_terms": [
+      "邵阳",
+      "Shaoyang"
+    ],
+    "option_fragments": [
+      "邵阳",
+      "Shaoyang"
+    ],
+    "airport_keywords": [
+      "wgn"
+    ]
+  },
+  {
+    "name_cn": "舟山",
+    "name_en": "Zhoushan",
+    "search_terms": [
+      "舟山",
+      "Zhoushan"
+    ],
+    "option_fragments": [
+      "舟山",
+      "Zhoushan"
+    ],
+    "airport_keywords": [
+      "hsn"
+    ]
+  },
+  {
+    "name_cn": "连云港",
+    "name_en": "Lianyungang",
+    "search_terms": [
+      "连云港",
+      "Lianyungang"
+    ],
+    "option_fragments": [
+      "连云港",
+      "Lianyungang"
+    ],
+    "airport_keywords": [
+      "lyg"
+    ]
+  },
+  {
+    "name_cn": "徐州",
+    "name_en": "Xuzhou",
+    "search_terms": [
+      "徐州",
+      "Xuzhou"
+    ],
+    "option_fragments": [
+      "徐州",
+      "Xuzhou"
+    ],
+    "airport_keywords": [
+      "xuz"
+    ]
+  },
+  {
+    "name_cn": "盐城",
+    "name_en": "Yancheng",
+    "search_terms": [
+      "盐城",
+      "Yancheng"
+    ],
+    "option_fragments": [
+      "盐城",
+      "Yancheng"
+    ],
+    "airport_keywords": [
+      "ynz"
+    ]
+  },
+  {
+    "name_cn": "临沂",
+    "name_en": "Linyi",
+    "search_terms": [
+      "临沂",
+      "Linyi"
+    ],
+    "option_fragments": [
+      "临沂",
+      "Linyi"
+    ],
+    "airport_keywords": [
+      "lyi"
+    ]
+  },
+  {
+    "name_cn": "济宁",
+    "name_en": "Jining",
+    "search_terms": [
+      "济宁",
+      "Jining"
+    ],
+    "option_fragments": [
+      "济宁",
+      "Jining"
+    ],
+    "airport_keywords": [
+      "jng"
+    ]
+  },
+  {
+    "name_cn": "东营",
+    "name_en": "Dongying",
+    "search_terms": [
+      "东营",
+      "Dongying"
+    ],
+    "option_fragments": [
+      "东营",
+      "Dongying"
+    ],
+    "airport_keywords": [
+      "doy"
+    ]
+  },
+  {
+    "name_cn": "临汾",
+    "name_en": "Linfen",
+    "search_terms": [
+      "临汾",
+      "Linfen"
+    ],
+    "option_fragments": [
+      "临汾",
+      "Linfen"
+    ],
+    "airport_keywords": [
+      "lfq"
+    ]
+  },
+  {
+    "name_cn": "大同",
+    "name_en": "Datong",
+    "search_terms": [
+      "大同",
+      "Datong"
+    ],
+    "option_fragments": [
+      "大同",
+      "Datong"
+    ],
+    "airport_keywords": [
+      "dat"
+    ]
+  },
+  {
+    "name_cn": "运城",
+    "name_en": "Yuncheng",
+    "search_terms": [
+      "运城",
+      "Yuncheng"
+    ],
+    "option_fragments": [
+      "运城",
+      "Yuncheng"
+    ],
+    "airport_keywords": [
+      "ycu"
+    ]
+  },
+  {
+    "name_cn": "忻州",
+    "name_en": "Xinzhou",
+    "search_terms": [
+      "忻州",
+      "Xinzhou"
+    ],
+    "option_fragments": [
+      "忻州",
+      "Xinzhou"
+    ],
+    "airport_keywords": [
+      "wut"
+    ]
+  },
+  {
+    "name_cn": "长治",
+    "name_en": "Changzhi",
+    "search_terms": [
+      "长治",
+      "Changzhi"
+    ],
+    "option_fragments": [
+      "长治",
+      "Changzhi"
+    ],
+    "airport_keywords": [
+      "cih"
+    ]
+  },
+  {
+    "name_cn": "吕梁",
+    "name_en": "Lvliang",
+    "search_terms": [
+      "吕梁",
+      "lvliang",
+      "luliang"
+    ],
+    "option_fragments": [
+      "吕梁",
+      "Lvliang"
+    ],
+    "airport_keywords": [
+      "llv"
+    ]
+  },
+  {
+    "name_cn": "纽约",
+    "name_en": "New York",
+    "search_terms": [
+      "纽约",
+      "new york",
+      "nyc"
+    ],
+    "option_fragments": [
+      "纽约",
+      "New York"
+    ],
+    "airport_keywords": [
+      "jfk",
+      "lga",
+      "ewr"
+    ]
+  },
+  {
+    "name_cn": "洛杉矶",
+    "name_en": "Los Angeles",
+    "search_terms": [
+      "洛杉矶",
+      "los angeles",
+      "la"
+    ],
+    "option_fragments": [
+      "洛杉矶",
+      "Los Angeles"
+    ],
+    "airport_keywords": [
+      "lax"
+    ]
+  },
+  {
+    "name_cn": "旧金山",
+    "name_en": "San Francisco",
+    "search_terms": [
+      "旧金山",
+      "san francisco",
+      "sf"
+    ],
+    "option_fragments": [
+      "旧金山",
+      "San Francisco"
+    ],
+    "airport_keywords": [
+      "sfo"
+    ]
+  },
+  {
+    "name_cn": "西雅图",
+    "name_en": "Seattle",
+    "search_terms": [
+      "西雅图",
+      "seattle"
+    ],
+    "option_fragments": [
+      "西雅图",
+      "Seattle"
+    ],
+    "airport_keywords": [
+      "sea"
+    ]
+  },
+  {
+    "name_cn": "芝加哥",
+    "name_en": "Chicago",
+    "search_terms": [
+      "芝加哥",
+      "chicago"
+    ],
+    "option_fragments": [
+      "芝加哥",
+      "Chicago"
+    ],
+    "airport_keywords": [
+      "ord",
+      "mdw"
+    ]
+  },
+  {
+    "name_cn": "波士顿",
+    "name_en": "Boston",
+    "search_terms": [
+      "波士顿",
+      "boston"
+    ],
+    "option_fragments": [
+      "波士顿",
+      "Boston"
+    ],
+    "airport_keywords": [
+      "bos"
+    ]
+  },
+  {
+    "name_cn": "华盛顿",
+    "name_en": "Washington",
+    "search_terms": [
+      "华盛顿",
+      "washington",
+      "dc"
+    ],
+    "option_fragments": [
+      "华盛顿",
+      "Washington"
+    ],
+    "airport_keywords": [
+      "iad",
+      "dca"
+    ]
+  },
+  {
+    "name_cn": "迈阿密",
+    "name_en": "Miami",
+    "search_terms": [
+      "迈阿密",
+      "miami"
+    ],
+    "option_fragments": [
+      "迈阿密",
+      "Miami"
+    ],
+    "airport_keywords": [
+      "mia"
+    ]
+  },
+  {
+    "name_cn": "奥兰多",
+    "name_en": "Orlando",
+    "search_terms": [
+      "奥兰多",
+      "orlando"
+    ],
+    "option_fragments": [
+      "奥兰多",
+      "Orlando"
+    ],
+    "airport_keywords": [
+      "mco"
+    ]
+  },
+  {
+    "name_cn": "拉斯维加斯",
+    "name_en": "Las Vegas",
+    "search_terms": [
+      "拉斯维加斯",
+      "las vegas"
+    ],
+    "option_fragments": [
+      "拉斯维加斯",
+      "Las Vegas"
+    ],
+    "airport_keywords": [
+      "las"
+    ]
+  },
+  {
+    "name_cn": "达拉斯",
+    "name_en": "Dallas",
+    "search_terms": [
+      "达拉斯",
+      "dallas"
+    ],
+    "option_fragments": [
+      "达拉斯",
+      "Dallas"
+    ],
+    "airport_keywords": [
+      "dfw",
+      "dal"
+    ]
+  },
+  {
+    "name_cn": "休斯敦",
+    "name_en": "Houston",
+    "search_terms": [
+      "休斯敦",
+      "houston"
+    ],
+    "option_fragments": [
+      "休斯敦",
+      "Houston"
+    ],
+    "airport_keywords": [
+      "iah",
+      "hou"
+    ]
+  },
+  {
+    "name_cn": "亚特兰大",
+    "name_en": "Atlanta",
+    "search_terms": [
+      "亚特兰大",
+      "atlanta"
+    ],
+    "option_fragments": [
+      "亚特兰大",
+      "Atlanta"
+    ],
+    "airport_keywords": [
+      "atl"
+    ]
+  },
+  {
+    "name_cn": "丹佛",
+    "name_en": "Denver",
+    "search_terms": [
+      "丹佛",
+      "denver"
+    ],
+    "option_fragments": [
+      "丹佛",
+      "Denver"
+    ],
+    "airport_keywords": [
+      "den"
+    ]
+  },
+  {
+    "name_cn": "底特律",
+    "name_en": "Detroit",
+    "search_terms": [
+      "底特律",
+      "detroit"
+    ],
+    "option_fragments": [
+      "底特律",
+      "Detroit"
+    ],
+    "airport_keywords": [
+      "dtw"
+    ]
+  },
+  {
+    "name_cn": "费城",
+    "name_en": "Philadelphia",
+    "search_terms": [
+      "费城",
+      "philadelphia"
+    ],
+    "option_fragments": [
+      "费城",
+      "Philadelphia"
+    ],
+    "airport_keywords": [
+      "phl"
+    ]
+  },
+  {
+    "name_cn": "明尼阿波利斯",
+    "name_en": "Minneapolis",
+    "search_terms": [
+      "明尼阿波利斯",
+      "minneapolis"
+    ],
+    "option_fragments": [
+      "明尼阿波利斯",
+      "Minneapolis"
+    ],
+    "airport_keywords": [
+      "msp"
+    ]
+  },
+  {
+    "name_cn": "圣地亚哥",
+    "name_en": "San Diego",
+    "search_terms": [
+      "圣地亚哥",
+      "san diego"
+    ],
+    "option_fragments": [
+      "圣地亚哥",
+      "San Diego"
+    ],
+    "airport_keywords": [
+      "san"
+    ]
+  },
+  {
+    "name_cn": "凤凰城",
+    "name_en": "Phoenix",
+    "search_terms": [
+      "凤凰城",
+      "phoenix"
+    ],
+    "option_fragments": [
+      "凤凰城",
+      "Phoenix"
+    ],
+    "airport_keywords": [
+      "phx"
+    ]
+  },
+  {
+    "name_cn": "波特兰",
+    "name_en": "Portland",
+    "search_terms": [
+      "波特兰",
+      "portland"
+    ],
+    "option_fragments": [
+      "波特兰",
+      "Portland"
+    ],
+    "airport_keywords": [
+      "pdx"
+    ]
+  },
+  {
+    "name_cn": "伦敦",
+    "name_en": "London",
+    "search_terms": [
+      "伦敦",
+      "london"
+    ],
+    "option_fragments": [
+      "伦敦",
+      "London"
+    ],
+    "airport_keywords": [
+      "lhr",
+      "lgw"
+    ]
+  },
+  {
+    "name_cn": "巴黎",
+    "name_en": "Paris",
+    "search_terms": [
+      "巴黎",
+      "paris"
+    ],
+    "option_fragments": [
+      "巴黎",
+      "Paris"
+    ],
+    "airport_keywords": [
+      "cdg",
+      "ory"
+    ]
+  },
+  {
+    "name_cn": "法兰克福",
+    "name_en": "Frankfurt",
+    "search_terms": [
+      "法兰克福",
+      "frankfurt"
+    ],
+    "option_fragments": [
+      "法兰克福",
+      "Frankfurt"
+    ],
+    "airport_keywords": [
+      "fra"
+    ]
+  },
+  {
+    "name_cn": "慕尼黑",
+    "name_en": "Munich",
+    "search_terms": [
+      "慕尼黑",
+      "munich",
+      "muenchen"
+    ],
+    "option_fragments": [
+      "慕尼黑",
+      "Munich"
+    ],
+    "airport_keywords": [
+      "muc"
+    ]
+  },
+  {
+    "name_cn": "柏林",
+    "name_en": "Berlin",
+    "search_terms": [
+      "柏林",
+      "berlin"
+    ],
+    "option_fragments": [
+      "柏林",
+      "Berlin"
+    ],
+    "airport_keywords": [
+      "ber"
+    ]
+  },
+  {
+    "name_cn": "罗马",
+    "name_en": "Rome",
+    "search_terms": [
+      "罗马",
+      "rome",
+      "roma"
+    ],
+    "option_fragments": [
+      "罗马",
+      "Rome"
+    ],
+    "airport_keywords": [
+      "fco",
+      "cia"
+    ]
+  },
+  {
+    "name_cn": "米兰",
+    "name_en": "Milan",
+    "search_terms": [
+      "米兰",
+      "milan",
+      "milano"
+    ],
+    "option_fragments": [
+      "米兰",
+      "Milan"
+    ],
+    "airport_keywords": [
+      "mxp",
+      "lin"
+    ]
+  },
+  {
+    "name_cn": "马德里",
+    "name_en": "Madrid",
+    "search_terms": [
+      "马德里",
+      "madrid"
+    ],
+    "option_fragments": [
+      "马德里",
+      "Madrid"
+    ],
+    "airport_keywords": [
+      "mad"
+    ]
+  },
+  {
+    "name_cn": "巴塞罗那",
+    "name_en": "Barcelona",
+    "search_terms": [
+      "巴塞罗那",
+      "barcelona"
+    ],
+    "option_fragments": [
+      "巴塞罗那",
+      "Barcelona"
+    ],
+    "airport_keywords": [
+      "bcn"
+    ]
+  },
+  {
+    "name_cn": "阿姆斯特丹",
+    "name_en": "Amsterdam",
+    "search_terms": [
+      "阿姆斯特丹",
+      "amsterdam"
+    ],
+    "option_fragments": [
+      "阿姆斯特丹",
+      "Amsterdam"
+    ],
+    "airport_keywords": [
+      "ams"
+    ]
+  },
+  {
+    "name_cn": "苏黎世",
+    "name_en": "Zurich",
+    "search_terms": [
+      "苏黎世",
+      "zurich"
+    ],
+    "option_fragments": [
+      "苏黎世",
+      "Zurich"
+    ],
+    "airport_keywords": [
+      "zrh"
+    ]
+  },
+  {
+    "name_cn": "日内瓦",
+    "name_en": "Geneva",
+    "search_terms": [
+      "日内瓦",
+      "geneva"
+    ],
+    "option_fragments": [
+      "日内瓦",
+      "Geneva"
+    ],
+    "airport_keywords": [
+      "gva"
+    ]
+  },
+  {
+    "name_cn": "维也纳",
+    "name_en": "Vienna",
+    "search_terms": [
+      "维也纳",
+      "vienna"
+    ],
+    "option_fragments": [
+      "维也纳",
+      "Vienna"
+    ],
+    "airport_keywords": [
+      "vie"
+    ]
+  },
+  {
+    "name_cn": "布拉格",
+    "name_en": "Prague",
+    "search_terms": [
+      "布拉格",
+      "prague"
+    ],
+    "option_fragments": [
+      "布拉格",
+      "Prague"
+    ],
+    "airport_keywords": [
+      "prg"
+    ]
+  },
+  {
+    "name_cn": "布达佩斯",
+    "name_en": "Budapest",
+    "search_terms": [
+      "布达佩斯",
+      "budapest"
+    ],
+    "option_fragments": [
+      "布达佩斯",
+      "Budapest"
+    ],
+    "airport_keywords": [
+      "bud"
+    ]
+  },
+  {
+    "name_cn": "哥本哈根",
+    "name_en": "Copenhagen",
+    "search_terms": [
+      "哥本哈根",
+      "copenhagen"
+    ],
+    "option_fragments": [
+      "哥本哈根",
+      "Copenhagen"
+    ],
+    "airport_keywords": [
+      "cph"
+    ]
+  },
+  {
+    "name_cn": "斯德哥尔摩",
+    "name_en": "Stockholm",
+    "search_terms": [
+      "斯德哥尔摩",
+      "stockholm"
+    ],
+    "option_fragments": [
+      "斯德哥尔摩",
+      "Stockholm"
+    ],
+    "airport_keywords": [
+      "arn"
+    ]
+  },
+  {
+    "name_cn": "奥斯陆",
+    "name_en": "Oslo",
+    "search_terms": [
+      "奥斯陆",
+      "oslo"
+    ],
+    "option_fragments": [
+      "奥斯陆",
+      "Oslo"
+    ],
+    "airport_keywords": [
+      "osl"
+    ]
+  },
+  {
+    "name_cn": "赫尔辛基",
+    "name_en": "Helsinki",
+    "search_terms": [
+      "赫尔辛基",
+      "helsinki"
+    ],
+    "option_fragments": [
+      "赫尔辛基",
+      "Helsinki"
+    ],
+    "airport_keywords": [
+      "hel"
+    ]
+  },
+  {
+    "name_cn": "都柏林",
+    "name_en": "Dublin",
+    "search_terms": [
+      "都柏林",
+      "dublin"
+    ],
+    "option_fragments": [
+      "都柏林",
+      "Dublin"
+    ],
+    "airport_keywords": [
+      "dub"
+    ]
+  },
+  {
+    "name_cn": "布鲁塞尔",
+    "name_en": "Brussels",
+    "search_terms": [
+      "布鲁塞尔",
+      "brussels"
+    ],
+    "option_fragments": [
+      "布鲁塞尔",
+      "Brussels"
+    ],
+    "airport_keywords": [
+      "bru"
+    ]
+  },
+  {
+    "name_cn": "里斯本",
+    "name_en": "Lisbon",
+    "search_terms": [
+      "里斯本",
+      "lisbon"
+    ],
+    "option_fragments": [
+      "里斯本",
+      "Lisbon"
+    ],
+    "airport_keywords": [
+      "lis"
+    ]
+  },
+  {
+    "name_cn": "雅典",
+    "name_en": "Athens",
+    "search_terms": [
+      "雅典",
+      "athens"
+    ],
+    "option_fragments": [
+      "雅典",
+      "Athens"
+    ],
+    "airport_keywords": [
+      "ath"
+    ]
+  },
+  {
+    "name_cn": "华沙",
+    "name_en": "Warsaw",
+    "search_terms": [
+      "华沙",
+      "warsaw"
+    ],
+    "option_fragments": [
+      "华沙",
+      "Warsaw"
+    ],
+    "airport_keywords": [
+      "waw"
+    ]
+  },
+  {
+    "name_cn": "伊斯坦布尔",
+    "name_en": "Istanbul",
+    "search_terms": [
+      "伊斯坦布尔",
+      "istanbul"
+    ],
+    "option_fragments": [
+      "伊斯坦布尔",
+      "Istanbul"
+    ],
+    "airport_keywords": [
+      "ist"
+    ]
+  },
+  {
+    "name_cn": "莫斯科",
+    "name_en": "Moscow",
+    "search_terms": [
+      "莫斯科",
+      "moscow"
+    ],
+    "option_fragments": [
+      "莫斯科",
+      "Moscow"
+    ],
+    "airport_keywords": [
+      "svo"
+    ]
+  }
+]
