@@ -13,12 +13,14 @@ from config.environments import get_environment
 from config.order_city_config import build_random_city_pairs, resolve_order_route_seed
 from framework.business_records import CustomerRecord, OrderRecord, QuotedOrderRecord
 from framework.reporting import attach_screenshot, sanitize_filename, write_environment_properties
+from pages.airport_management_page import AirportManagementPage
 from pages.clue_page import CluePage
 from pages.customer_page import CustomerPage
 from pages.login_page import LoginPage
 from pages.order_detail_page import OrderDetailPage
 from pages.order_management_page import OrderManagementPage
 from pages.order_page import OrderPage
+from pages.special_charter_page import SpecialCharterPage
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -155,6 +157,13 @@ def customer_page(home_page: LoginPage, environment: dict) -> CustomerPage:
 
 
 @pytest.fixture
+def airport_management_page(home_page: LoginPage, environment: dict) -> AirportManagementPage:
+    airport_management_page = AirportManagementPage(home_page.page, environment)
+    airport_management_page.open()
+    return airport_management_page
+
+
+@pytest.fixture
 def order_page(home_page: LoginPage, environment: dict) -> OrderPage:
     order_page = OrderPage(home_page.page, environment)
     order_page.open()
@@ -197,6 +206,13 @@ def order_management_page(home_page: LoginPage, environment: dict) -> OrderManag
     order_management_page = OrderManagementPage(home_page.page, environment)
     order_management_page.open()
     return order_management_page
+
+
+@pytest.fixture
+def special_charter_page(home_page: LoginPage, environment: dict) -> SpecialCharterPage:
+    special_charter_page = SpecialCharterPage(home_page.page, environment)
+    special_charter_page.open()
+    return special_charter_page
 
 
 @pytest.fixture

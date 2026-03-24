@@ -1,5 +1,37 @@
 import os
 from copy import deepcopy
+from pathlib import Path
+
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DOTENV_FILES = (".env", ".env.local")
+
+
+def _strip_wrapping_quotes(value: str) -> str:
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in {'"', "'"}:
+        return value[1:-1]
+    return value
+
+
+def _load_dotenv_files() -> None:
+    for file_name in DOTENV_FILES:
+        dotenv_path = PROJECT_ROOT / file_name
+        if not dotenv_path.exists():
+            continue
+
+        for raw_line in dotenv_path.read_text(encoding="utf-8-sig").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+
+            key, value = line.split("=", 1)
+            key = key.strip()
+            if not key or key in os.environ:
+                continue
+            os.environ[key] = _strip_wrapping_quotes(value.strip())
+
+
+_load_dotenv_files()
 
 
 def _read_env_value(env_name: str, key: str, default: str = "") -> str:

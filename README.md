@@ -41,8 +41,8 @@ pip install -r .\requirements.txt
 playwright install
 ```
 
-3. Use `.env.example` as a reference for the variables you need.
-4. Export the target URL and credentials in your shell before running tests.
+3. Copy `.env.example` to `.env`.
+4. Fill in the target URL and credentials in `.env`.
 
 ## Runtime Settings
 
@@ -57,13 +57,23 @@ playwright install
 For `TEST_ENV=test`, the variables are `CRM_TEST_BASE_URL`, `CRM_TEST_USERNAME`, and `CRM_TEST_PASSWORD`.
 The config also accepts generic fallbacks such as `CRM_BASE_URL`, `CRM_USERNAME`, and `CRM_PASSWORD`.
 
-Example PowerShell setup:
+The project now auto-loads repository-local `.env` and `.env.local` files.
+Shell environment variables still win if you want to override a value temporarily.
+
+Example `.env`:
+
+```dotenv
+TEST_ENV=test
+CRM_TEST_BASE_URL=https://dev.yiyuehk.com/pc/#/pc/user/login
+CRM_TEST_USERNAME=your-username
+CRM_TEST_PASSWORD=your-password
+```
+
+Example temporary PowerShell override:
 
 ```powershell
-$env:TEST_ENV = "test"
-$env:CRM_TEST_BASE_URL = "https://dev.yiyuehk.com/pc/#/pc/user/login"
-$env:CRM_TEST_USERNAME = "your-username"
-$env:CRM_TEST_PASSWORD = "your-password"
+$env:CRM_TEST_USERNAME = "debug-user"
+$env:CRM_TEST_PASSWORD = "debug-password"
 ```
 
 ## Commands
